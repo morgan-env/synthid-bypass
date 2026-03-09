@@ -1,0 +1,13 @@
+{
+  "name": "synthid-bypass",
+  "version": "1.0.0",
+  "description": "Project for fixing lint issues",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "stylelint": "^16.0.0",
+    "stylelint-config-standard": "^36.0.0"
+  }
+}
